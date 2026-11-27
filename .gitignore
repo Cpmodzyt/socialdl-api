@@ -1,0 +1,17 @@
+# Secrets — never commit
+.env
+
+# Build output
+bin/
+socialdl-api
+
+# Downloads are never kept, but just in case
+*.part
+*.ytdl
+downloads/
+
+# Token provider clone (gitignored; setup-pot.sh re-creates it)
+third_party/bgutil-ytdlp-pot-provider/
+
+# NOTE: cookies.txt is committed ON PURPOSE — it is the signed-in Google
+# session so clones work without re-login. The repo must stay private.
